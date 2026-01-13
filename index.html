@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adventure Log: Liv & Yo</title>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="image-modal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="expanded-img">
+    </div>
+
+    <div id="cover-screen">
+        <div class="loader-container">
+            <div class="pixel-spinner">⏳</div>
+            <h1 class="glitch-text" data-text="AMISTAD.EXE">AMISTAD.EXE</h1>
+            <p>Cargando archivos del servidor...</p>
+            <button class="btn-retro" id="btnAbrir">➤ INICIAR SISTEMA</button>
+            <p class="tiny-text">Sound: ON 🔊</p>
+        </div>
+    </div>
+
+    <div class="desktop">
+        
+        <div class="top-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="bar-title">♥ Best_Friends_v2.5.html</span>
+        </div>
+
+        <div class="window-content">
+            
+            <section id="tab-perfil" class="tab active">
+                <div class="profile-layout">
+                    <div class="polaroid-main">
+                        <img src="Portada.jpg" alt="Avatar" onerror="this.src='https://placehold.co/400x300?text=Error+Portada.jpg'">
+                        <span class="tape"></span>
+                    </div>
+                    
+                    <div class="rpg-stats">
+                        <h3>PLAYER: LIV</h3>
+                        <div class="stat-row">
+                            <span>Clase:</span> <span>Duo Legendario</span>
+                        </div>
+                        <div class="stat-row">
+                            <span>Nivel:</span> <span>25 (Max)</span>
+                        </div>
+                        <div class="stat-bar-container">
+                            <span>Lealtad</span>
+                            <div class="bar-bg"><div class="bar-fill" style="width: 100%"></div></div>
+                        </div>
+                        <div class="stat-bar-container">
+                            <span>Risas</span>
+                            <div class="bar-bg"><div class="bar-fill" style="width: 99%"></div></div>
+                        </div>
+                        <div class="stat-bar-container">
+                            <span>Suerte</span>
+                            <div class="bar-bg"><div class="bar-fill" style="width: 100%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="retro-box">
+                    <p class="typing-effect">"No es solo un juego, es el mejor equipo." 🎮</p>
+                </div>
+            </section>
+
+            <section id="tab-carta" class="tab">
+                <div class="notepad">
+                    <div class="notepad-header">nota_amistad.txt</div>
+                    <div class="notepad-body">
+                        <p id="typewriter-text"></p> </div>
+                </div>
+                <div id="raw-text" style="display:none;">
+Hablando en serio Liv, valoro demasiado nuestra amistad.
+
+Eres súper auténtica. Desde que te conocí conectamos muy rápido ⚡ (algo rarísimo hoy en día, y menos en un juego).
+
+Quiero que sepas que eres especial. No dejes que nadie diga lo contrario. Aunque pasen días o meses sin hablar, aquí tienes a tu amigo fiel.
+
+¡Gracias por ser mi Player 2! 👾
+                </div>
+            </section>
+
+            <section id="tab-galeria" class="tab">
+                <h3 class="pixel-title">📂 /Imágenes/Recuerdos</h3>
+                <div class="gallery-scroll">
+                    <div class="photo-card"><img src="foto1.jpg" onerror="this.src='https://placehold.co/150?text=foto1.jpg'"></div>
+                    <div class="photo-card"><img src="foto2.jpg" onerror="this.src='https://placehold.co/150?text=foto2.jpg'"></div>
+                    <div class="photo-card"><img src="foto3.jpg" onerror="this.src='https://placehold.co/150?text=foto3.jpg'"></div>
+                    <div class="photo-card"><img src="foto4.jpg" onerror="this.src='https://placehold.co/150?text=foto4.jpg'"></div>
+                    <div class="photo-card"><img src="foto5.jpg" onerror="this.src='https://placehold.co/150?text=foto5.jpg'"></div>
+                    <div class="photo-card"><img src="foto6.jpg" onerror="this.src='https://placehold.co/150?text=foto6.jpg'"></div>
+                    <div class="photo-card"><img src="foto7.jpg" onerror="this.src='https://placehold.co/150?text=foto7.jpg'"></div>
+                    <div class="photo-card"><img src="foto8.jpg" onerror="this.src='https://placehold.co/150?text=foto8.jpg'"></div>
+                    <div class="photo-card"><img src="foto9.jpg" onerror="this.src='https://placehold.co/150?text=foto9.jpg'"></div>
+                    <div class="photo-card"><img src="foto10.jpg" onerror="this.src='https://placehold.co/150?text=foto10.jpg'"></div>
+                    <div class="photo-card"><img src="foto11.jpg" onerror="this.src='https://placehold.co/150?text=foto11.jpg'"></div>
+                </div>
+                <p class="hint">Scroll horizontal >>></p>
+            </section>
+
+            <section id="tab-story" class="tab">
+                <h3 class="pixel-title">💾 Archivos Guardados</h3>
+                
+                <div class="file-folder">
+                    <span class="icon">🎵</span>
+                    <div class="folder-info">
+                        <strong>Origen.log</strong>
+                        <p>Todo empezó en TikTok. Comentaste "¿quién para jugar?" y yo justo buscaba dúo. ¡El mejor "match" de amistad!</p>
+                    </div>
+                </div>
+
+                <div class="file-folder">
+                    <span class="icon">🤣</span>
+                    <div class="folder-info">
+                        <strong>Risas.log</strong>
+                        <p>La chica suertuda... alta y cabezona jajaja (es broma xD). Gracias por alegrar los días con tus ocurrencias random.</p>
+                    </div>
+                </div>
+
+                <div class="file-folder">
+                    <span class="icon">♑</span>
+                    <div class="folder-info">
+                        <strong>Capricornio.dat</strong>
+                        <p>12 de Enero. Dicen que son las personas más leales y amigables. Con razón eres única. ✨</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="tab-final" class="tab">
+                <div class="final-card">
+                    <div class="photo-frame-simple">
+                        <img src="foto12.jpg" alt="Final" onerror="this.src='https://placehold.co/400x300?text=foto12.jpg'">
+                    </div>
+                    
+                    <div class="console-text">
+                        <p>> Bueno amiguita Liv...</p>
+                        <p>> Espero te guste. Se me complicó hacerlo jaja, pensaba en otra cosa.</p>
+                        <p>> Si estuviéramos cerca tal vez te hubiera dado algo jaja xD, pero el destino quiso que estemos así: para ser nosotros mismos sin máscaras.</p>
+                        <p>> Nunca cambies.</p>
+                        <p class="blink">> Los recuerdos siempre quedan. ;)</p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <div class="dock">
+            <button class="dock-btn active" data-target="tab-perfil">👤<span class="tooltip">Perfil</span></button>
+            <button class="dock-btn" data-target="tab-carta">📝<span class="tooltip">Carta</span></button>
+            <button class="dock-btn" data-target="tab-galeria">📸<span class="tooltip">Album</span></button>
+            <button class="dock-btn" data-target="tab-story">💾<span class="tooltip">Story</span></button>
+            <button class="dock-btn" data-target="tab-final">✨<span class="tooltip">Extra</span></button>
+        </div>
+
+    </div>
+
+    <audio id="audioPlayer" loop><source src="musica.mp3" type="audio/mpeg"></audio>
+    <audio id="popSound"><source src="pop.mp3" type="audio/mpeg"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
